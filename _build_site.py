@@ -7,7 +7,7 @@ def t(s):
     return re.sub(r'\[([^\]]+)\]', r'<span class="ph">[\1]</span>', s)
 def ph_plain(s): return s  # attribute-safe
 EMAIL='omersafatrzgl@gmail.com'
-DEMO_TO='info@turco.studio'  # demo form mailto recipient (also DEMO_TO in main.js)
+DEMO_TO='omersafatrzgl@gmail.com'  # demo form mailto recipient (also DEMO_TO in main.js)
 IG_USER='studio.turco'
 IG_URL='https://instagram.com/studio.turco'
 ADDR_TR='Küçükçekmece, İstanbul'

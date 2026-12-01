@@ -14,7 +14,7 @@ const BOOKED_JSON = '../data/booked.json'; /* relative to js/main.js */
 
 /* >>> CONFIG: demo form. It does not send anything itself: it opens the visitor's email app (mailto:)
    with a filled-in email to DEMO_TO. Keep in sync with DEMO_TO in _build_site.py. <<< */
-const DEMO_TO = 'info@turco.studio';
+const DEMO_TO = 'omersafatrzgl@gmail.com';
 const DEMO_MAIL = {
   tr: {
     subject: 'Demo Başvurusu — ',
