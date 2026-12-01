@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 1.7 444.5 61.8" role="img" aria-label="turco.studio" color="#F1EADC">
+  <title>turco.studio</title>
+  <g fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="miter">
+    <path d="M11 2V48a12 12 0 0 0 12 12M0 24H23"/>
+    <path d="M35.5 24V47.5a12.5 12.5 0 0 0 25 0M60.5 24V60"/>
+    <path d="M76.5 60V24M76.5 40a16 16 0 0 1 16-16"/>
+    <path d="M136.8 30.4A18 18 0 1 0 136.8 53.6"/>
+    <circle cx="170.5" cy="42" r="18"/>
+    <path d="M247.7 28.5A9 9 0 1 0 239 42A9 9 0 1 1 230.3 55.5" transform="translate(0 0)"/>
+    <path d="M271.5 2V48a12 12 0 0 0 12 12M260.5 24H283.5"/>
+    <path d="M296 24V47.5a12.5 12.5 0 0 0 25 0M321 24V60"/>
+    <circle cx="355" cy="42" r="18"/>
+    <path d="M373 2V60"/>
+    <path d="M389 24V60"/>
+    <circle cx="423" cy="42" r="18"/>
+  </g>
+  <circle cx="389" cy="6.5" r="4.8" fill="currentColor"/>
+  <circle cx="209" cy="55" r="8.5" fill="#E2472B"/>
+</svg>

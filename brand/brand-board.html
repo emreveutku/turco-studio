@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>turco.studio — brand board</title>
+<link rel="icon" href="logo/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0F0D0C;--graphite:#1B1815;--line:#2C2723;--paper:#F1EADC;--dust:#A39A8C;--nar:#004d4d;--nar-deep:#3aa6a6;
+--fd:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;--ft:"Instrument Sans","Helvetica Neue",Arial,sans-serif;--fm:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--night);color:var(--paper);font:400 17px/1.6 var(--ft);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;border-top:1px solid var(--line)}
+.label{font:500 12px/1 var(--fm);letter-spacing:.04em;color:var(--dust);margin-bottom:12px;display:flex;gap:12px;align-items:center}
+.label::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--nar-deep)}
+h1,h2,h3{font-family:var(--fd);letter-spacing:-.02em;line-height:1.08;font-weight:700}
+h2{font-size:clamp(2rem,1.5rem + 2.4vw,3.2rem);margin-bottom:16px;font-weight:800}
+.lead{color:var(--dust);max-width:60ch;margin-bottom:48px}
+header{padding:32px 0 112px}
+header nav{display:flex;justify-content:space-between;font:500 12px var(--fm);color:var(--dust);letter-spacing:.04em;margin-bottom:112px}
+header .hero{width:min(100%,760px);display:block}
+header p{margin-top:32px;color:var(--dust);max-width:52ch;font-size:21px;line-height:1.5}
+.grid{display:grid;gap:24px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr 1fr}header nav{margin-bottom:64px}}
+@media(max-width:560px){.g2,.g3,.g4{grid-template-columns:1fr}section{padding:64px 0}}
+.tile{border-radius:12px;padding:40px 32px;display:flex;flex-direction:column;justify-content:space-between;gap:32px;min-height:180px;border:1px solid var(--line)}
+.tile img{width:100%;max-width:360px;display:block}
+.tile small,.cap{font:400 12px/1.4 var(--fm);letter-spacing:.04em;opacity:.7}
+.t-night{background:var(--night)}.t-paper{background:var(--paper);color:var(--night);border-color:var(--paper)}
+.t-gr{background:var(--graphite)}.t-nar{background:var(--nar);color:var(--paper);border-color:var(--nar)}
+.icons{display:flex;gap:24px;align-items:flex-end;flex-wrap:wrap}
+.icons img{display:block;border-radius:22%}
+.sizes{display:flex;gap:24px;align-items:flex-end;margin-top:24px}
+.sw{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--graphite)}
+.sw i{display:block;height:120px}
+.sw div{padding:16px}
+.sw b{font:700 18px var(--fd);display:block}
+.sw span{font:400 12px/1.7 var(--fm);color:var(--dust);display:block;letter-spacing:.04em}
+.ratio{display:flex;height:40px;border-radius:8px;overflow:hidden;margin:48px 0 8px;border:1px solid var(--line)}
+.ratio span{flex:var(--f)}
+table{width:100%;border-collapse:collapse;font:400 14px var(--fm)}
+td,th{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);font-weight:400}
+th{color:var(--dust);font-size:12px}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;border:1px solid}
+.ok{color:#9ccf8c}.warn{color:#e8b866}.bad{color:#ef7b66}
+.spec{padding:32px;border:1px solid var(--line);border-radius:12px;background:var(--graphite)}
+.spec .big{font-family:var(--fd);font-weight:800;font-size:clamp(3rem,2rem+5vw,5.5rem);line-height:1;letter-spacing:-.03em;margin:16px 0}
+.spec .name{font:500 12px var(--fm);color:var(--nar-deep);letter-spacing:.04em}
+.scale div{display:flex;gap:24px;align-items:baseline;border-bottom:1px solid var(--line);padding:8px 0}
+.scale code{font:400 12px var(--fm);color:var(--dust);flex:0 0 110px}
+.scale span{font-family:var(--fd);font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.dd{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.dd .stage{padding:40px 32px;display:flex;align-items:center;justify-content:center;min-height:150px}
+.dd .stage img{width:100%;max-width:300px}
+.dd p{padding:14px 16px;font-size:14px;background:var(--graphite);display:flex;gap:10px}
+.dd p::before{font:700 14px var(--fm);flex:none}
+.do p::before{content:"+";color:#9ccf8c}.dont p::before{content:"x";color:#ef7b66}
+.dont .stage{outline:2px dashed #ef7b66;outline-offset:-10px}.do .stage{outline:2px dashed #9ccf8c;outline-offset:-10px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--nar);color:var(--paper);font:600 15px var(--ft);padding:14px 22px;border-radius:99px;text-decoration:none;transition:transform .4s var(--ease)}
+.cta:hover{transform:translateY(-2px)}
+.cta i{width:8px;height:8px;border-radius:50%;background:var(--night);animation:rec 2.4s var(--ease) infinite}
+@keyframes rec{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.cta i{animation:none}.cta{transition:none}}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--dust);font:400 12px var(--fm);letter-spacing:.04em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <nav><span>BRAND BOARD / v1.0</span><span>TR + EN</span></nav>
+  <img class="hero" src="logo/turco-logo-primary.svg" alt="turco.studio">
+  <p>Yerel kökten, global sesle. Minimal, tipografik, sıcak analog. / Local roots, global sound. Minimal, typographic, warm analog.</p>
+</header>
+</div>
+
+<section><div class="wrap">
+  <div class="label">01 / LOGO</div>
+  <h2>Küçük harf. Tek çizgi. Bir nokta.</h2>
+  <p class="lead">Harfler yalnızca daire yayı ve düz çizgiden kurulur, yani fonta bağlı değildir. Nokta, kayıt düğmesidir: tek nar rengi.</p>
+  <div class="grid g2">
+    <div class="tile t-night"><img src="logo/turco-logo-light.svg" alt="turco.studio, koyu zemin"><small>turco-logo-light.svg · koyu zemin</small></div>
+    <div class="tile t-paper"><img src="logo/turco-logo-dark.svg" alt="turco.studio, açık zemin"><small>turco-logo-dark.svg · açık zemin</small></div>
+    <div class="tile t-nar" style="color:var(--night)"><img src="logo/turco-logo-mono.svg" alt="turco.studio mono" style="color:var(--night)"><small>turco-logo-mono.svg · tek renk (currentColor)</small></div>
+    <div class="tile t-gr"><img src="logo/turco-logo-primary.svg" alt="turco.studio primary"><small>turco-logo-primary.svg · ana (harfler currentColor)</small></div>
+  </div>
+  <div class="grid g2" style="margin-top:48px;align-items:start">
+    <div>
+      <div class="label">MONOGRAM + FAVICON</div>
+      <div class="icons">
+        <img src="logo/turco-mark.svg" width="168" height="168" alt="mark">
+        <img src="logo/favicon.svg" width="96" height="96" alt="favicon">
+        <img src="logo/favicon.svg" width="32" height="32" alt="favicon 32">
+        <img src="logo/favicon.svg" width="16" height="16" alt="favicon 16">
+      </div>
+      <p class="cap" style="margin-top:16px">t'nin kıvrık ayağı noktaya uzanır. 16 px'te okunur.</p>
+    </div>
+    <div>
+      <div class="label">KORUMA ALANI / MİN. BOYUT</div>
+      <div style="border:1px dashed var(--dust);padding:36px;display:inline-block;border-radius:4px;max-width:100%"><img src="logo/turco-logo-light.svg" width="260" alt="" style="display:block;max-width:100%"></div>
+      <p class="cap" style="margin-top:16px">Her yönde ≥ 0.5H boşluk · minimum 96 px genişlik · altında monogram.</p>
+      <div class="sizes"><img src="logo/turco-logo-light.svg" width="96" alt=""><img src="logo/turco-logo-light.svg" width="160" alt=""></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="label">02 / RENK</div>
+  <h2>Gece, kâğıt ve bir turkuaz.</h2>
+  <p class="lead">Koyu zemin, sıcak off-white, tek vurgu. Turkuaz her yerdeyse hiçbir yerde değildir.</p>
+  <div class="grid g4">
+    <div class="sw"><i style="background:#0F0D0C;box-shadow:inset 0 0 0 1px #2C2723"></i><div><b>Gece</b><span>#0F0D0C · 15,13,12</span><span>%55 · zemin</span></div></div>
+    <div class="sw"><i style="background:#F1EADC"></i><div><b>Kâğıt</b><span>#F1EADC · 241,234,220</span><span>%25 · metin / açık zemin</span></div></div>
+    <div class="sw"><i style="background:#1B1815"></i><div><b>Grafit</b><span>#1B1815 · 27,24,21</span><span>%10 · yüzey</span></div></div>
+    <div class="sw"><i style="background:#A39A8C"></i><div><b>Pus</b><span>#A39A8C · 163,154,140</span><span>%7 · ikincil metin</span></div></div>
+    <div class="sw"><i style="background:#004d4d"></i><div><b>Turkuaz</b><span>#004d4d · 0,77,77</span><span>%3 · tek vurgu (dolgu)</span></div></div>
+    <div class="sw"><i style="background:#3aa6a6"></i><div><b>Turkuaz Açık</b><span>#3aa6a6 · 58,166,166</span><span>koyu zeminde metin / çizgi</span></div></div>
+    <div class="sw"><i style="background:#2C2723"></i><div><b>Çizgi</b><span>#2C2723 · 44,39,35</span><span>ayırıcılar</span></div></div>
+  </div>
+  <div class="ratio" aria-label="kullanım oranı"><span style="--f:55;background:#0F0D0C"></span><span style="--f:25;background:#F1EADC"></span><span style="--f:10;background:#1B1815"></span><span style="--f:7;background:#A39A8C"></span><span style="--f:3;background:#004d4d"></span></div>
+  <p class="cap">Kullanım oranı 55 / 25 / 10 / 7 / 3</p>
+  <table style="margin-top:48px">
+    <tr><th>ÇİFT</th><th>ORAN</th><th>WCAG</th></tr>
+    <tr><td>Kâğıt / Gece</td><td>16.2:1</td><td class="ok">AAA</td></tr>
+    <tr><td>Pus / Gece</td><td>7.0:1</td><td class="ok">AAA</td></tr>
+    <tr><td>Pus / Grafit</td><td>6.4:1</td><td class="ok">AA</td></tr>
+    <tr><td>Turkuaz Açık / Gece</td><td>6.6:1</td><td class="ok">AA</td></tr>
+    <tr><td>Kâğıt / Turkuaz (buton)</td><td>8.1:1</td><td class="ok">AAA</td></tr>
+    <tr><td>Turkuaz Açık / Grafit</td><td>6.1:1</td><td class="ok">AA</td></tr>
+    <tr><td>Turkuaz / Gece</td><td>2.0:1</td><td class="warn">yalnızca dolgu</td></tr>
+    <tr><td>Pus / Kâğıt</td><td>2.3:1</td><td class="bad">kullanma</td></tr>
+  </table>
+</div></section>
+
+<section><div class="wrap">
+  <div class="label">03 / TİPOGRAFİ</div>
+  <h2>Üç yüz, üç görev.</h2>
+  <p class="lead">Hepsi Google Fonts. Türkçe karakterler (ğ ş ı İ ö ü ç) tam destekli.</p>
+  <div class="grid g3" style="margin-bottom:48px">
+    <div class="spec"><span class="name">DISPLAY · BRICOLAGE GROTESQUE</span><div class="big">Aa ğş</div><p style="color:var(--dust)">Başlıklar. 700 / 800, −0.02em, küçük harf tercih.</p></div>
+    <div class="spec"><span class="name">METİN · INSTRUMENT SANS</span><div class="big" style="font-family:var(--ft);font-weight:500">Aa ğş</div><p style="color:var(--dust)">Gövde ve arayüz. 400 / 500 / 600, satır 1.6.</p></div>
+    <div class="spec"><span class="name">MONO · IBM PLEX MONO</span><div class="big" style="font-family:var(--fm);font-weight:500;letter-spacing:-.05em">Aa ğş</div><p style="color:var(--dust)">Teknik detay: 48 kHz · 24 bit · Neve 1073.</p></div>
+  </div>
+  <div class="scale">
+    <div><code>5xl · 84</code><span style="font-size:clamp(2.6rem,6vw,5.25rem)">sesin evi</span></div>
+    <div><code>4xl · 60</code><span style="font-size:clamp(2.2rem,4.5vw,3.75rem)">kayıt, miks, master</span></div>
+    <div><code>3xl · 44</code><span style="font-size:clamp(1.8rem,3.5vw,2.75rem)">demo gönder</span></div>
+    <div><code>2xl · 33</code><span style="font-size:clamp(1.5rem,2.6vw,2.06rem)">yeni sanatçılara kapımız açık</span></div>
+    <div><code>xl · 26</code><span style="font-size:1.625rem">Samimi ama ciddi zanaat.</span></div>
+    <div><code>base · 17</code><span style="font:400 17px/1.6 var(--ft);letter-spacing:0">Gövde metni, sıcak ve açık konuşur. Kendine güvenen bir abi/abla gibi; abartısız.</span></div>
+    <div><code>xs · 12 mono</code><span style="font:400 12px var(--fm);letter-spacing:.04em;color:var(--dust)">STÜDYO A · 48 KHZ / 24 BIT · İSTANBUL</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="label">04 / UI DİLİ</div>
+  <h2>Nokta nabız atar.</h2>
+  <p class="lead">Hareket yavaş ve analog: 240–600 ms, yumuşak çıkış, zıplama yok. Nar yalnızca küçük, kritik yerlerde.</p>
+  <a class="cta" href="#"><i></i>demo gönder / send a demo</a>
+</div></section>
+
+<section><div class="wrap">
+  <div class="label">05 / YAP · YAPMA</div>
+  <h2>Doğru kullanım</h2>
+  <p class="lead">Logo her zaman verilen SVG'lerle, yeterli koruma alanıyla ve yeterli kontrastla kullanılır.</p>
+  <div class="grid g3">
+    <div class="dd do"><div class="stage" style="background:var(--night)"><img src="logo/turco-logo-light.svg" alt=""></div><p>Koyu zeminde light logo.</p></div>
+    <div class="dd do"><div class="stage" style="background:var(--paper)"><img src="logo/turco-logo-dark.svg" alt=""></div><p>Açık zeminde dark logo (koyu nar nokta).</p></div>
+    <div class="dd do"><div class="stage" style="background:var(--nar)"><img src="logo/turco-logo-mono.svg" alt="" style="color:var(--night)"></div><p>Nar zeminde yalnızca mono logo.</p></div>
+    <div class="dd dont"><div class="stage" style="background:var(--night)"><img src="logo/turco-logo-light.svg" alt="" style="transform:scaleX(1.5) skewX(-12deg);max-width:200px"></div><p>Gerdirme, eğme, döndürme.</p></div>
+    <div class="dd dont"><div class="stage" style="background:var(--nar)"><img src="logo/turco-logo-light.svg" alt=""></div><p>Nar zeminde nar nokta; kayboluyor.</p></div>
+    <div class="dd dont"><div class="stage" style="background:var(--night)"><span style="font:800 40px var(--fd);letter-spacing:-.02em;text-transform:uppercase;color:#4aa3ff;text-shadow:0 0 14px #4aa3ff">TURCO STUDIO</span></div><p>Büyük harf, neon, başka renk, yeniden yazım.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="label">06 / FOTOĞRAF</div>
+  <h2>Gerçek oda, gerçek ışık.</h2>
+  <div class="grid g3" style="margin-top:32px">
+    <div class="tile t-gr" style="background:radial-gradient(120% 90% at 20% 90%,#3a2214 0%,#1B1815 55%,#0F0D0C 100%)"><span class="cap">PLACEHOLDER · tungsten, düşük anahtar</span><small>Mekân detay: düğme, kablo, el</small></div>
+    <div class="tile t-gr" style="background:radial-gradient(90% 80% at 80% 20%,#4a1a10 0%,#1B1815 55%,#0F0D0C 100%)"><span class="cap">PLACEHOLDER · REC lambası, nar pratik ışık</span><small>Portre: tek ışık, doğrudan bakış</small></div>
+    <div class="tile t-gr" style="background:radial-gradient(100% 90% at 50% 100%,#2c2218 0%,#1B1815 60%,#0F0D0C 100%)"><span class="cap">PLACEHOLDER · geniş oda, gren</span><small>Kenarda kompozisyon, bol gölge</small></div>
+  </div>
+  <p class="cap" style="margin-top:24px">Stok yok · HDR yok · soğuk mavi ton yok · kulaklıklı silüet yok. Metin için Gece scrim %50–70.</p>
+</div></section>
+
+<footer><div class="wrap">turco.studio · brand board v1.0 · detaylar: visual-identity.md</div></footer>
+</body>
+</html>

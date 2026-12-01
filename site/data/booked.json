@@ -1,0 +1,5 @@
+{
+  "_readme": "SADECE YEDEK: Doluluk artik Google Takvim'den (apps-script/KURULUM.md) geliyor. Bu dosya yalnizca main.js'te BOOKING_API_URL hala 'YOUR_APPS_SCRIPT_WEB_APP_URL' iken kullanilir. Ornek: {\"booked\": [\"2026-12-12\"], \"closed\": []}. FALLBACK ONLY: availability now comes from Google Calendar; this file is used only while BOOKING_API_URL is the placeholder.",
+  "booked": [],
+  "closed": []
+}
