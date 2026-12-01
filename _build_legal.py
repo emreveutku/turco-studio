@@ -23,7 +23,7 @@ KVKK_TR = dict(
  sections=[
   ('Veri sorumlusu', [f"{CONTROLLER['tr']} (turco.studio), {ADDRESS['tr']}. İletişim: {{mail}}"]),
   ('Hangi verileri işliyoruz', [[
-    "**Demo formu:** Instagram kullanıcı adı ve mahlas. İstersen e-posta, şehir, tür, müzik linki ve not.",
+    "**Demo formu:** Instagram kullanıcı adı ve mahlas. İstersen e-posta, şehir, tür, müzik linki, not ve maile eklediğin ses dosyası. Form bir şey göndermez; bilgiler kendi e-posta uygulamandan bize mail olarak gelir.",
     "**Randevu formu:** ad soyad, telefon ve seçtiğin tarih. İstersen Instagram, sanatçı adı, amaç ve not.",
     "**E-posta:** bize yazarsan e-posta adresin ve mesajın.",
     "**Site ziyareti:** IP adresi ve tarayıcı bilgisi, barındırma ve yazı tipi sağlayıcılarının sunucu kayıtlarında teknik olarak tutulur. Biz bu kayıtlara erişmiyoruz."]]),
@@ -36,10 +36,9 @@ KVKK_TR = dict(
   ('Kimlerle paylaşıyoruz', [
     "Verilerini satmıyor, reklam ya da pazarlama için kimseyle paylaşmıyoruz. Yalnızca işi yürütmek için kullandığımız şu hizmet sağlayıcılara aktarılır. Sunucuları yurt dışındadır (ABD):",
     ["**Google LLC** (Google Takvim, Gmail, Apps Script): randevu talepleri ve e-postalar",
-     "**Formspree, Inc.:** demo formu gönderimleri",
      "**GitHub, Inc.:** sitenin barındırılması",
      "**Google Fonts:** sitedeki yazı tipleri"],
-    "Yurt dışına aktarım KVKK m.9 kapsamında yapılır. Formdaki onay kutusunu işaretleyerek bu aktarıma açık rıza vermiş olursun. Kanunen zorunlu olduğunda verilerin yetkili kamu kurumlarıyla da paylaşılabilir."]),
+    "Yurt dışına aktarım KVKK m.9 kapsamında yapılır. Formdaki onay kutusunu işaretleyerek ya da bize e-posta göndererek bu aktarıma açık rıza vermiş olursun. Kanunen zorunlu olduğunda verilerin yetkili kamu kurumlarıyla da paylaşılabilir."]),
   ('Ne kadar saklıyoruz', [[
     "Demolar: 1 yıl, sonra silinir.",
     "Randevu talepleri: onaylanmayanlar 30 gün içinde, gerçekleşen randevular 1 yıl sonra silinir. Fatura kesildiyse ilgili kayıtlar yasal süre boyunca (10 yıl) saklanır.",
@@ -63,7 +62,7 @@ KVKK_EN = dict(
  sections=[
   ('Data controller', [f"{CONTROLLER['en']} (turco.studio), {ADDRESS['en']}. Contact: {{mail}}"]),
   ('What we collect', [[
-    "**Demo form:** Instagram handle and artist name. Optionally email, city, genre, music link and a note.",
+    "**Demo form:** Instagram handle and artist name. Optionally email, city, genre, music link, a note and the audio file you attach. The form sends nothing itself; your details reach us as an email from your own email app.",
     "**Booking form:** full name, phone and the date you pick. Optionally Instagram, artist name, purpose and a note.",
     "**Email:** your address and message, if you write to us.",
     "**Visiting the site:** your IP address and browser details are kept technically in the server logs of our hosting and font providers. We don't access these logs."]]),
@@ -76,10 +75,9 @@ KVKK_EN = dict(
   ('Who we share it with', [
     "We don't sell your data or share it for advertising or marketing. It goes only to the service providers we use to do the work. Their servers are abroad (USA):",
     ["**Google LLC** (Google Calendar, Gmail, Apps Script): booking requests and email",
-     "**Formspree, Inc.:** demo form submissions",
      "**GitHub, Inc.:** hosting this site",
      "**Google Fonts:** the site's typefaces"],
-    "Transfers abroad are made under Art. 9 KVKK. By ticking the consent box on a form you give explicit consent to this transfer. Where the law requires it, data may also be shared with competent public authorities."]),
+    "Transfers abroad are made under Art. 9 KVKK. By ticking the consent box on a form or emailing us, you give explicit consent to this transfer. Where the law requires it, data may also be shared with competent public authorities."]),
   ('How long we keep it', [[
     "Demos: 1 year, then deleted.",
     "Booking requests: deleted within 30 days if not confirmed; completed bookings are deleted after 1 year. If an invoice was issued, the related records are kept for the legal period (10 years).",

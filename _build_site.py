@@ -7,6 +7,7 @@ def t(s):
     return re.sub(r'\[([^\]]+)\]', r'<span class="ph">[\1]</span>', s)
 def ph_plain(s): return s  # attribute-safe
 EMAIL='omersafatrzgl@gmail.com'
+DEMO_TO='info@turco.studio'  # demo form mailto recipient (also DEMO_TO in main.js)
 IG_USER='studio.turco'
 IG_URL='https://instagram.com/studio.turco'
 ADDR_TR='Küçükçekmece, İstanbul'
@@ -49,16 +50,17 @@ L['tr']=dict(
  b_ok_more="Bu bir talep. Henüz onaylanmış bir rezervasyonun yok; telefonda teyit edene kadar gün kesinleşmez.",
  b_err="Bir şey ters gitti, talebin gönderilemedi. Birkaç saniye sonra tekrar dene. Olmazsa omersafatrzgl@gmail.com adresine yaz, biz ilgileniriz.",
  s_demo='Demo gönder', demo_intro="Kapı açık. Gönderilen her demoyu dinliyoruz; en beğendiklerimize biz ulaşıyor, ücretsiz yardımcı oluyoruz.",
- mail_line="Formdaki platformlara yüklemek istemezsen demonu mail adresimize de atabilirsin.",
+ mailto_note="Butona tıkladığında e-posta uygulaman bilgilerinle hazır açılır. Ses dosyanı (.wav / .mp3) açılan maile ekleyip gönderebilirsin.",
+ copy_pre='Mail uygulaman yok mu? Adresi kopyala:', copy_done='Kopyalandı', copy_aria='E-posta adresini kopyala',
  reply_note="Her demoya [2 hafta] içinde dönüş yapıyoruz. Evet, olumsuz da olsa. Cevap gelmediyse spam klasörüne bak, yine de yoksa yaz.",
  f=dict(instagram=('Instagram kullanıcı adı',"Başında @ olmadan yazabilirsin. Harf, rakam, nokta ve alt çizgi."),artist_name=('Mahlas',"Sahnede ya da kayıtta nasıl biliniyorsan."),email=('E-posta',"Dönüşü buraya yapacağız."),city=('Şehir',"Nerede yaşıyorsun?"),
    genre=('Müzik türü','Türü bil, bilmiyorsan "karışık" yaz. Etiket şart değil.'),link=('Demo linki',"SoundCloud, Spotify, Drive veya Dropbox. Erişim açık olsun, şifre varsa yaz."),
    note=('Kısa not',"Kimsin, ne yapıyorsun, ne arıyorsun? 3–4 cümle yeter.")),
  genres=['Rock / Psikedelik','Pop','Arabesk','Elektronik / Kulüp','Hip-hop / Rap','Bağımsız / Alternatif','Türkü / Halk','Caz','Karışık','Diğer'], select_ph='Seç…', optional='isteğe bağlı', required_lbl='zorunlu', mail_aria='Demo için e-posta taslağı aç',
  consent_pre="Bilgilerimin demo değerlendirmesi ve iletişim amacıyla işlenmesini kabul ediyorum. ", consent_link='[KVKK Aydınlatma Metni]', consent_post=" okudum.",
- submit='Demoyu gönder', sending='Gönderiliyor…',
+ submit='Demo gönder', sending='Mail açılıyor…',
  m=dict(required="Bu alan boş kalmasın.",email="E-posta adresi eksik ya da hatalı görünüyor.",url="Link tam görünmüyor. https:// ile başlasın.",handle="Kullanıcı adı yalnızca harf, rakam, nokta ve alt çizgi içerebilir (en fazla 30 karakter).",consent="Devam etmek için onay vermen gerekiyor."),
- ok_title='Demon bize ulaştı.', ok="Demon bize ulaştı. Teşekkürler. Her demoyu dinleriz; sıra gelince sana yazacağız.",
+ ok_title='Mail taslağın hazır.', ok="Mail taslağın hazır. Ses dosyanı ekle ve gönder; gönderdiğin anda demon bize ulaşır. Mail uygulaman açılmadıysa bilgilerini aşağıdaki adrese kendin gönderebilirsin.",
  err="Bir şey ters gitti, demon gönderilemedi. Birkaç saniye sonra tekrar dene. Olmazsa omersafatrzgl@gmail.com adresine yaz, biz ilgileniriz.",
  demo_mode='Demo modu: form henüz bir uç noktaya bağlı değil, hiçbir şey gönderilmedi.',
  form_err_sum='Formda düzeltilmesi gereken alanlar var.',
@@ -101,16 +103,17 @@ L['en']=dict(
  b_ok_more="This is a request. You don't have a confirmed booking yet; the day isn't locked in until we've confirmed it by phone.",
  b_err="Something went wrong and your request didn't send. Try again in a few seconds. If it keeps happening, write to omersafatrzgl@gmail.com and we'll sort it out.",
  s_demo='Send a demo', demo_intro="The door's open. We listen to every demo we get; the ones we love most, we reach out to and help for free.",
- mail_line="Don't want to upload to the platforms in the form? You can email your demo to us instead.",
+ mailto_note="When you click the button, your email app opens with your details filled in. Attach your audio file (.wav / .mp3) to that email and send it.",
+ copy_pre='No email app? Copy the address:', copy_done='Copied', copy_aria='Copy the email address',
  reply_note="We reply to every demo within [2 weeks]. Yes, even the \"not this time\" ones. No reply? Check your spam folder. Still nothing? Write to us.",
  f=dict(instagram=('Instagram handle',"You can leave out the @. Letters, numbers, dots and underscores."),artist_name=('Artist name',"However you're known on stage or on record."),email=('Email',"We'll reply here."),city=('City',"Where are you based?"),
    genre=('Genre','Know it? Write it. Don\'t? Put "mixed". No label required.'),link=('Demo link',"SoundCloud, Spotify, Drive or Dropbox. Make it accessible; add the password if needed."),
    note=('Short note',"Who are you, what do you do, what are you looking for? 3–4 sentences is enough.")),
  genres=['Rock / Psychedelic','Pop','Arabesk','Electronic / Club','Hip-hop / Rap','Indie / Alternative','Folk / Türkü','Jazz','Mixed','Other'], select_ph='Choose…', optional='optional', required_lbl='required', mail_aria='Open an email draft for your demo',
  consent_pre="I agree to my information being processed for demo review and contact purposes. I've read the ", consent_link='[Privacy Notice (KVKK)]', consent_post=".",
- submit='Send demo', sending='Sending…',
+ submit='Send demo', sending='Opening email…',
  m=dict(required="Please fill this in.",email="That email address looks incomplete or wrong.",url="That link looks incomplete. Start with https://",handle="Handles can only use letters, numbers, dots and underscores (30 characters max).",consent="You need to tick this to continue."),
- ok_title='Your demo reached us.', ok="Your demo reached us. Thanks. We listen to every one; we'll write when it's your turn.",
+ ok_title='Your email draft is ready.', ok="Your email draft is ready. Attach your audio file and send it; your demo reaches us the moment you do. If your email app didn't open, send your details to the address below yourself.",
  err="Something went wrong and your demo didn't send. Try again in a few seconds. If it keeps happening, write to omersafatrzgl@gmail.com and we'll sort it out.",
  demo_mode='Demo mode: the form is not connected to an endpoint yet, nothing was sent.',
  form_err_sum='Some fields need your attention.',
@@ -379,14 +382,12 @@ def build(k):
     <header class="sec__h reveal"><span class="idx">04</span><h2 id="demo-h">{a(c['s_demo'])}</h2></header>
     <div class="demo__txt">
       <p class="lead reveal">{a(c['demo_intro'])}</p>
-      <p class="mailline reveal">{a(c['mail_line'])}</p>
-      <p class="reveal"><a class="btn btn--mail" id="mail-btn" href="mailto:{EMAIL}" aria-label="{a(c['mail_aria'])}: {EMAIL}"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.75"/></svg><span class="mono">{EMAIL}</span><span aria-hidden="true">↗</span></a></p>
       <p class="note reveal">{t(c['reply_note'])}</p>
     </div>
     <div class="demo__form reveal">
       <form id="demo-form" novalidate
         data-msg-required="{a(m['required'])}" data-msg-email="{a(m['email'])}" data-msg-url="{a(m['url'])}" data-msg-handle="{a(m['handle'])}" data-msg-consent="{a(m['consent'])}"
-        data-msg-sending="{a(c['sending'])}" data-msg-demo="{a(c['demo_mode'])}" data-msg-summary="{a(c['form_err_sum'])}">
+        data-msg-sending="{a(c['sending'])}" data-to="{DEMO_TO}" data-msg-summary="{a(c['form_err_sum'])}">
         <div class="status err-box" id="form-error" role="alert" tabindex="-1" hidden>{t(c['err'])}</div>
         <div class="fields">{field('instagram','instagram',req=True,ac='autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" inputmode="text" pattern="[A-Za-z0-9._]{1,30}"',prefix='@')}{field('artist','artist_name',req=True,ac='autocomplete="nickname"')}{field('email','email','email',ac='autocomplete="email" inputmode="email"')}{field('city','city',ac='autocomplete="address-level1"')}
           <div class="field" data-field="genre">
@@ -413,11 +414,13 @@ def build(k):
           <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
         </div>
         <button class="btn btn--lg" type="submit" id="submit"><span class="btn__t">{a(c['submit'])}</span></button>
+        <p class="mailto-note">{a(c['mailto_note'])}</p>
+        <p class="copyline"><span>{a(c['copy_pre'])}</span> <button type="button" class="copy" data-copy="{DEMO_TO}" data-done="{a(c['copy_done'])}" aria-label="{a(c['copy_aria'])}: {DEMO_TO}"><span class="copy__a mono">{DEMO_TO}</span><svg class="ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M16 8V4H4v12h4" fill="none" stroke="currentColor" stroke-width="1.75"/></svg><span class="copy__s mono" role="status"></span></button></p>
       </form>
       <div class="status ok-box" id="form-ok" role="status" tabindex="-1" hidden>
         <p class="ok-h"><span class="rec__dot" aria-hidden="true"></span> {a(c['ok_title'])}</p>
         <p>{a(c['ok'][len(c['ok_title']):].strip())}</p>
-        <p class="mono demo-flag" id="demo-flag" hidden></p>
+        <p class="copyline"><span>{a(c['copy_pre'])}</span> <button type="button" class="copy" data-copy="{DEMO_TO}" data-done="{a(c['copy_done'])}" aria-label="{a(c['copy_aria'])}: {DEMO_TO}"><span class="copy__a mono">{DEMO_TO}</span><svg class="ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M16 8V4H4v12h4" fill="none" stroke="currentColor" stroke-width="1.75"/></svg><span class="copy__s mono" role="status"></span></button></p>
       </div>
     </div>
   </div>
