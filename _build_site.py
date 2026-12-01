@@ -151,6 +151,8 @@ WAVE=wave_svg()
 def logo_dims(name,w):
     m=re.search(r'viewBox="[-\d.]+ [-\d.]+ ([\d.]+) ([\d.]+)"',open(OUT+'assets/'+name).read())
     vw,vh=float(m.group(1)),float(m.group(2)); return w,round(w*vh/vw)
+# legal pages (built by _build_legal.py)
+LEG={'tr':['/kvkk/','/gizlilik/'],'en':['/en/privacy-notice/','/en/privacy/']}
 # section ids
 IDS={'tr':['mekan','hizmetler','randevu','demo'],'en':['space','services','booking','demo']}
 
@@ -351,7 +353,7 @@ def build(k):
           <div class="field field--check" data-field="b-consent">
             <div class="check">
               <input type="checkbox" id="b-consent" name="consent" required aria-describedby="b-consent-err">
-              <label for="b-consent">{a(c['b_consent_pre'])}<a class="ph" href="#kvkk">{a(c['consent_link'])}</a>{a(c['consent_post'])}</label>
+              <label for="b-consent">{a(c['b_consent_pre'])}<a href="{LEG[k][0]}" target="_blank" rel="noopener">{a(c['consent_link'].strip('[]'))}</a>{a(c['consent_post'])}</label>
             </div>
             <p class="err" id="b-consent-err" hidden></p>
           </div>
@@ -404,7 +406,7 @@ def build(k):
           <div class="field field--check" data-field="consent">
             <div class="check">
               <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-err">
-              <label for="consent">{a(c['consent_pre'])}<a class="ph" href="#kvkk">{a(c['consent_link'])}</a>{a(c['consent_post'])}</label>
+              <label for="consent">{a(c['consent_pre'])}<a href="{LEG[k][0]}" target="_blank" rel="noopener">{a(c['consent_link'].strip('[]'))}</a>{a(c['consent_post'])}</label>
             </div>
             <p class="err" id="consent-err" hidden></p>
           </div>
@@ -437,7 +439,7 @@ def build(k):
     </div>
     <div class="foot__bot">
       <p>{t(c['bottom'])}</p>
-      <p id="kvkk"><a href="#kvkk">{a(c['legal'][0])}</a> · <a href="#kvkk">{a(c['legal'][1])}</a></p>
+      <p id="kvkk"><a href="{LEG[k][0]}">{a(c['legal'][0])}</a> · <a href="{LEG[k][1]}">{a(c['legal'][1])}</a></p>
       <p><a href="#top">{a(c['top'])} <span aria-hidden="true">↑</span></a></p>
     </div>
   </div>
@@ -448,3 +450,4 @@ def build(k):
 '''
 open(OUT+'index.html','w').write(build('tr'))
 open(OUT+'en/index.html','w').write(build('en'))
+import _build_legal  # legal pages
