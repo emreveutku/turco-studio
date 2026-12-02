@@ -64,7 +64,7 @@ L['tr']=dict(
  err="Bir şey ters gitti, demon gönderilemedi. Birkaç saniye sonra tekrar dene. Olmazsa info@turco.studio adresine yaz, biz ilgileniriz.",
  demo_mode='Demo modu: form henüz bir uç noktaya bağlı değil, hiçbir şey gönderilmedi.',
  form_err_sum='Formda düzeltilmesi gereken alanlar var.',
- foot_tag='Yerel DNA. Sınırsız frekans.', contact='İletişim', social='Sosyal',
+ foot_tag='Ses senin, gerisi bizde.', contact='İletişim', social='Sosyal',
  legal=['KVKK Aydınlatma Metni','Gizlilik'], bottom='© [2026] turco.studio. Tüm hakları saklıdır. İstanbul\'da yapıldı.', top='Yukarı',
 )
 L['en']=dict(
@@ -117,7 +117,7 @@ L['en']=dict(
  err="Something went wrong and your demo didn't send. Try again in a few seconds. If it keeps happening, write to info@turco.studio and we'll sort it out.",
  demo_mode='Demo mode: the form is not connected to an endpoint yet, nothing was sent.',
  form_err_sum='Some fields need your attention.',
- foot_tag='Local DNA. Unlimited frequency.', contact='Contact', social='Social',
+ foot_tag='Your sound, we do the rest.', contact='Contact', social='Social',
  legal=['Privacy Notice (KVKK)','Privacy'], bottom='© [2026] turco.studio. All rights reserved. Made in Istanbul.', top='Back to top',
 )
 
