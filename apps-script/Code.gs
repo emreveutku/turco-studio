@@ -7,7 +7,7 @@
 
 // ====== AYARLAR ======
 var CALENDAR_ID = 'BURAYA_TAKVIM_KIMLIGI';          // Takvim ayarları → Takvimi entegre et → Takvim kimliği
-var OWNER_EMAIL = 'omersafatrzgl@gmail.com';        // Talep maili buraya gelir
+var OWNER_EMAIL = 'info@turco.studio';        // Talep maili buraya gelir
 var TZ = 'Europe/Istanbul';
 var WINDOW_MONTHS = 3;                              // bugünden kaç ay ilerisi (sitedekiyle aynı)
 var PENDING_PREFIX = 'TALEP';                       // başlığı bununla başlayan etkinlik = bekleyen talep

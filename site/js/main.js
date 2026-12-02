@@ -14,7 +14,7 @@ const BOOKED_JSON = '../data/booked.json'; /* relative to js/main.js */
 
 /* >>> CONFIG: demo form. It does not send anything itself: it opens the visitor's email app (mailto:)
    with a filled-in email to DEMO_TO. Keep in sync with DEMO_TO in _build_site.py. <<< */
-const DEMO_TO = 'omersafatrzgl@gmail.com';
+const DEMO_TO = 'info@turco.studio';
 const DEMO_MAIL = {
   tr: {
     subject: 'Demo Başvurusu — ',
@@ -159,11 +159,11 @@ const MAIN_JS_URL = document.currentScript ? document.currentScript.src : locati
   var links = [].slice.call(document.querySelectorAll('.nav__links a'));
   if ('IntersectionObserver' in window && links.length) {
     var map = {};
-    links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) map[s.id] = a; });
+    links.forEach(function (a) { var h = a.getAttribute('href') || ''; if (h.charAt(0) !== '#' || h.length < 2) return; var s = document.querySelector(h); if (s) map[s.id] = a; });
     var so = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         if (e.isIntersecting && map[e.target.id]) {
-          links.forEach(function (a) { a.removeAttribute('aria-current'); });
+          links.forEach(function (a) { if (a.getAttribute('aria-current') === 'true') a.removeAttribute('aria-current'); });
           map[e.target.id].setAttribute('aria-current', 'true');
         }
       });

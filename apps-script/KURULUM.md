@@ -2,7 +2,7 @@
 
 Sonuç: Sitedeki randevu talepleri otomatik olarak Google Takvim'inde gri bir **TALEP — ad — telefon** etkinliği olur ve sana mail gelir. Onaylayınca etkinlik adındaki "TALEP" yazısını silersin, site o günü kendiliğinden **dolu** gösterir. Artık `booked.json` ile uğraşmak yok.
 
-Toplam süre: yaklaşık 15 dakika. Hepsini **omersafatrzgl@gmail.com** hesabıyla yap.
+Toplam süre: yaklaşık 15 dakika. Hepsini **info@turco.studio** hesabıyla yap.
 
 ---
 
@@ -21,7 +21,7 @@ Toplam süre: yaklaşık 15 dakika. Hepsini **omersafatrzgl@gmail.com** hesabıy
 3. Ortadaki `Code.gs` dosyasındaki her şeyi sil. Bu klasördeki `apps-script/Code.gs` dosyasının **tüm içeriğini** kopyalayıp yapıştır.
 4. En üstte şu iki satırı doldur:
    - `CALENDAR_ID`: 1. adımda kopyaladığın kimlik (tırnakların içine).
-   - `OWNER_EMAIL`: talep mailinin geleceği adres (hazır: `omersafatrzgl@gmail.com`).
+   - `OWNER_EMAIL`: talep mailinin geleceği adres (hazır: `info@turco.studio`).
 5. **Dosyayı kaydet** (disket simgesi veya Cmd/Ctrl + S).
 6. Sol menüde **Proje ayarları** (dişli) → **Saat dilimi** `Europe/Istanbul` (GMT+03:00) olsun; değilse değiştir.
 
@@ -34,7 +34,7 @@ Toplam süre: yaklaşık 15 dakika. Hepsini **omersafatrzgl@gmail.com** hesabıy
 ## 4) Web uygulaması olarak yayınla
 1. Sağ üstte **Dağıt** → **Yeni dağıtım**.
 2. Dişli simgesi (Tür seç) → **Web uygulaması**.
-3. **Yürütme kimliği:** `Ben` (omersafatrzgl@gmail.com).
+3. **Yürütme kimliği:** `Ben` (info@turco.studio).
 4. **Erişimi olanlar:** `Herkes`.
 5. **Dağıt** → (gerekirse yine izin ver) → **Web uygulaması URL'si**'ni kopyala (`https://script.google.com/macros/s/.../exec`).
 6. Tarayıcıda bu URL'yi aç: `{"ok":true,"booked":[],...}` görmelisin.

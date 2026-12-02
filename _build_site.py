@@ -6,8 +6,8 @@ def t(s):
     s=s.replace('&','&amp;').replace('<','&lt;')
     return re.sub(r'\[([^\]]+)\]', r'<span class="ph">[\1]</span>', s)
 def ph_plain(s): return s  # attribute-safe
-EMAIL='omersafatrzgl@gmail.com'
-DEMO_TO='omersafatrzgl@gmail.com'  # demo form mailto recipient (also DEMO_TO in main.js)
+EMAIL='info@turco.studio'
+DEMO_TO='info@turco.studio'  # demo form mailto recipient (also DEMO_TO in main.js)
 IG_USER='studio.turco'
 IG_URL='https://instagram.com/studio.turco'
 ADDR_TR='Küçükçekmece, İstanbul'
@@ -15,13 +15,13 @@ ADDR_EN='Küçükçekmece, Istanbul'
 
 L={}
 L['tr']=dict(
- lang='tr', path='', base='', other='en/', other_label='EN', other_name='English',
- title='turco.studio — Yerel DNA. Sınırsız frekans.',
- desc="İstanbul'da bağımsız bir prodüksiyon stüdyosu. Yerel DNA. Sınırsız frekans. Kayıt, mix, mastering, prodüksiyon. Demo gönder.",
+ lang='tr', path='', base='/', other='en/', other_label='EN', other_name='English',
+ title='turco.studio — Ses senin, gerisi bizde.',
+ desc="İstanbul'da bağımsız bir prodüksiyon stüdyosu. Ses senin, gerisi bizde. Kayıt, mix, mastering, prodüksiyon. Demo gönder.",
  og_locale='tr_TR', og_alt='en_US',
  skip='İçeriğe geç', nav_label='Ana gezinme', nav=[('mekan','Mekan'),('hizmetler','Ne yapıyoruz'),('randevu','Randevu'),('demo','Demo')],
  nav_cta='Demo gönder', logo_alt='turco.studio ana sayfa',
- hero_h=['Yerel DNA.','Sınırsız frekans.'],
+ hero_h=['Ses senin,','gerisi bizde.'],
  hero_sub="İstanbul'da bağımsız bir prodüksiyon stüdyosu. Kayıt, mix, mastering, prodüksiyon. Önce dinleriz.",
  cta1='Demo gönder', play='Dinle', pause='Durdur', wave_label='Dalga formu konumu', cta2='Mekanı gör', rec_place='İstanbul',
  s_space='Mekan', space_intro="Burası kalabalık bir stüdyo kompleksi değil. Küçük, sıcak, dikkatle kurulmuş bir yer. Kapıdan girersin, çay gelir, işe başlarız.",
@@ -48,7 +48,7 @@ L['tr']=dict(
  b_m=dict(date="Takvimden bir gün seç.",phone="Telefon numarası eksik ya da hatalı görünüyor. Örnek: 0532 123 45 67 ya da +90 532 123 45 67."),
  b_ok_title='Talebin bize ulaştı.', b_ok_day='Seçtiğin gün:', b_ok_call_pre='Seni ', b_ok_call_post=' numarasından arayacağız.',
  b_ok_more="Bu bir talep. Henüz onaylanmış bir rezervasyonun yok; telefonda teyit edene kadar gün kesinleşmez.",
- b_err="Bir şey ters gitti, talebin gönderilemedi. Birkaç saniye sonra tekrar dene. Olmazsa omersafatrzgl@gmail.com adresine yaz, biz ilgileniriz.",
+ b_err="Bir şey ters gitti, talebin gönderilemedi. Birkaç saniye sonra tekrar dene. Olmazsa info@turco.studio adresine yaz, biz ilgileniriz.",
  s_demo='Demo gönder', demo_intro="Kapı açık. Gönderilen her demoyu dinliyoruz; en beğendiklerimize biz ulaşıyor, ücretsiz yardımcı oluyoruz.",
  mailto_note="Butona tıkladığında e-posta uygulaman bilgilerinle hazır açılır. Ses dosyanı (.wav / .mp3) açılan maile ekleyip gönderebilirsin.",
  copy_pre='Mail uygulaman yok mu? Adresi kopyala:', copy_done='Kopyalandı', copy_aria='E-posta adresini kopyala',
@@ -61,20 +61,20 @@ L['tr']=dict(
  submit='Demo gönder', sending='Mail açılıyor…',
  m=dict(required="Bu alan boş kalmasın.",email="E-posta adresi eksik ya da hatalı görünüyor.",url="Link tam görünmüyor. https:// ile başlasın.",handle="Kullanıcı adı yalnızca harf, rakam, nokta ve alt çizgi içerebilir (en fazla 30 karakter).",consent="Devam etmek için onay vermen gerekiyor."),
  ok_title='Mail taslağın hazır.', ok="Mail taslağın hazır. Ses dosyanı ekle ve gönder; gönderdiğin anda demon bize ulaşır. Mail uygulaman açılmadıysa bilgilerini aşağıdaki adrese kendin gönderebilirsin.",
- err="Bir şey ters gitti, demon gönderilemedi. Birkaç saniye sonra tekrar dene. Olmazsa omersafatrzgl@gmail.com adresine yaz, biz ilgileniriz.",
+ err="Bir şey ters gitti, demon gönderilemedi. Birkaç saniye sonra tekrar dene. Olmazsa info@turco.studio adresine yaz, biz ilgileniriz.",
  demo_mode='Demo modu: form henüz bir uç noktaya bağlı değil, hiçbir şey gönderilmedi.',
  form_err_sum='Formda düzeltilmesi gereken alanlar var.',
  foot_tag='Yerel DNA. Sınırsız frekans.', contact='İletişim', social='Sosyal',
  legal=['KVKK Aydınlatma Metni','Gizlilik'], bottom='© [2026] turco.studio. Tüm hakları saklıdır. İstanbul\'da yapıldı.', top='Yukarı',
 )
 L['en']=dict(
- lang='en', path='en/', base='../', other='', other_label='TR', other_name='Türkçe',
- title='turco.studio — Local DNA. Unlimited frequency.',
- desc="An independent production studio in Istanbul. Local DNA. Unlimited frequency. Recording, mixing, mastering, production. Send a demo.",
+ lang='en', path='en/', base='/', other='', other_label='TR', other_name='Türkçe',
+ title='turco.studio — Your sound, we do the rest.',
+ desc="An independent production studio in Istanbul. Your sound, we do the rest. Recording, mixing, mastering, production. Send a demo.",
  og_locale='en_US', og_alt='tr_TR',
  skip='Skip to content', nav_label='Main navigation', nav=[('space','The Space'),('services','What we do'),('booking','Book a session'),('demo','Demo')],
  nav_cta='Send a demo', logo_alt='turco.studio home',
- hero_h=['Local DNA.','Unlimited frequency.'],
+ hero_h=['Your sound,','we do the rest.'],
  hero_sub="An independent production studio in Istanbul. Recording, mixing, mastering, production. We listen first.",
  cta1='Send a demo', play='Play', pause='Pause', wave_label='Playback position', cta2='See the space', rec_place='Istanbul',
  s_space='The Space', space_intro="This isn't a sprawling studio complex. It's small, warm, and carefully built. You walk in, tea shows up, we start.",
@@ -101,7 +101,7 @@ L['en']=dict(
  b_m=dict(date="Pick a day from the calendar.",phone="That phone number looks incomplete or wrong. Example: 0532 123 45 67 or +90 532 123 45 67."),
  b_ok_title='Your request reached us.', b_ok_day='Your day:', b_ok_call_pre="We'll call you on ", b_ok_call_post='.',
  b_ok_more="This is a request. You don't have a confirmed booking yet; the day isn't locked in until we've confirmed it by phone.",
- b_err="Something went wrong and your request didn't send. Try again in a few seconds. If it keeps happening, write to omersafatrzgl@gmail.com and we'll sort it out.",
+ b_err="Something went wrong and your request didn't send. Try again in a few seconds. If it keeps happening, write to info@turco.studio and we'll sort it out.",
  s_demo='Send a demo', demo_intro="The door's open. We listen to every demo we get; the ones we love most, we reach out to and help for free.",
  mailto_note="When you click the button, your email app opens with your details filled in. Attach your audio file (.wav / .mp3) to that email and send it.",
  copy_pre='No email app? Copy the address:', copy_done='Copied', copy_aria='Copy the email address',
@@ -114,7 +114,7 @@ L['en']=dict(
  submit='Send demo', sending='Opening email…',
  m=dict(required="Please fill this in.",email="That email address looks incomplete or wrong.",url="That link looks incomplete. Start with https://",handle="Handles can only use letters, numbers, dots and underscores (30 characters max).",consent="You need to tick this to continue."),
  ok_title='Your email draft is ready.', ok="Your email draft is ready. Attach your audio file and send it; your demo reaches us the moment you do. If your email app didn't open, send your details to the address below yourself.",
- err="Something went wrong and your demo didn't send. Try again in a few seconds. If it keeps happening, write to omersafatrzgl@gmail.com and we'll sort it out.",
+ err="Something went wrong and your demo didn't send. Try again in a few seconds. If it keeps happening, write to info@turco.studio and we'll sort it out.",
  demo_mode='Demo mode: the form is not connected to an endpoint yet, nothing was sent.',
  form_err_sum='Some fields need your attention.',
  foot_tag='Local DNA. Unlimited frequency.', contact='Contact', social='Social',
@@ -159,10 +159,20 @@ LEG={'tr':['/kvkk/','/gizlilik/'],'en':['/en/privacy-notice/','/en/privacy/']}
 # section ids
 IDS={'tr':['mekan','hizmetler','randevu','demo'],'en':['space','services','booking','demo']}
 
-def build(k):
+def build(k,PAGE='home'):
     c=L[k]; b=c['base']; ids=IDS[k]; a=html.escape
     url={'tr':'https://turco.studio/','en':'https://turco.studio/en/'}
-    nav=''.join(f'<li><a href="#{ids[i]}">{a(n[1])}</a></li>' for i,n in enumerate(c['nav']))
+    PG={'tr':{'home':'/','book':'/randevu/','demo':'/demo/'},'en':{'home':'/en/','book':'/en/booking/','demo':'/en/demo/'}}
+    OTH={'tr':'en','en':'tr'}
+    pu=PG[k]
+    def nav_html(page):
+        out=''
+        for i,n in enumerate(c['nav']):
+            if i<2: href=('#' if page=='home' else pu['home']+'#')+ids[i]; cur=''
+            else:
+                pk='book' if i==2 else 'demo'; href=pu[pk]; cur=' aria-current="page"' if page==pk else ''
+            out+=f'<li><a href="{href}"{cur}>{a(n[1])}</a></li>'
+        return out
     rooms=''
     for i,(key,name,sub,txt) in enumerate(c['rooms']):
         subh=f' <span class="room__sub">{a(sub)}</span>' if sub else ''
@@ -192,7 +202,6 @@ def build(k):
     opts=''.join(f'<option value="{a(g)}">{a(g)}</option>' for g in c['genres'])
     gl,gh=f['genre']; nl,nh=f['note']
     soc=f'<li><span class="soc__n">instagram</span> <a href="{IG_URL}" rel="me noopener">@{IG_USER}</a></li>'
-    mail_lnk=f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
     def mk(x): return a(x[:-1])+'<span class="mark">.</span>' if x.endswith('.') else a(x)
     hero_h=f'<span class="line">{mk(c["hero_h"][0])}</span> <span class="line">{mk(c["hero_h"][1])}</span>'
     cl=c['cal']; bf=c['bf']; bm=c['b_m']
@@ -215,52 +224,7 @@ def build(k):
     m=c['m']
     NAVW=logo_dims('turco-logo-nav.svg',96); FOOTW=logo_dims('turco-logo.svg',360); HEROW=logo_dims('turco-logo.svg',520)
     P=f'{url[k]}'
-    return f'''<!doctype html>
-<html lang="{c['lang']}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{a(c['title'])}</title>
-<meta name="description" content="{a(c['desc'])}">
-<meta name="theme-color" content="#000000">
-<meta name="color-scheme" content="dark">
-<link rel="canonical" href="{P}">
-<link rel="alternate" hreflang="tr" href="https://turco.studio/">
-<link rel="alternate" hreflang="en" href="https://turco.studio/en/">
-<link rel="alternate" hreflang="x-default" href="https://turco.studio/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="turco.studio">
-<meta property="og:title" content="{a(c['title'])}">
-<meta property="og:description" content="{a(c['desc'])}">
-<meta property="og:url" content="{P}">
-<meta property="og:locale" content="{c['og_locale']}">
-<meta property="og:locale:alternate" content="{c['og_alt']}">
-<meta property="og:image" content="https://turco.studio/assets/turco-logo.svg">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="{b}assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="{b}assets/favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{b}css/style.css">
-<script>document.documentElement.classList.add('js')</script>
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"MusicGroup","name":"turco.studio","url":"{P}","logo":"https://turco.studio/assets/turco-logo.svg","description":"{a(c['desc'])}","email":"{EMAIL}","sameAs":["{IG_URL}"]}}</script>
-</head>
-<body>
-<a class="skip" href="#main">{a(c['skip'])}</a>
-<header class="nav" id="top">
-  <div class="nav__in">
-    <a class="nav__logo" href="#top" aria-label="{a(c['logo_alt'])}"><img src="{b}assets/turco-logo-nav.svg" alt="turco.studio" width="{NAVW[0]}" height="{NAVW[1]}"></a>
-    <nav class="nav__links" aria-label="{a(c['nav_label'])}"><ul>{nav}</ul></nav>
-    <div class="nav__r">
-      <a class="lang" href="{b if k=='en' else ''}{c['other']}" hreflang="{'en' if k=='tr' else 'tr'}" lang="{'en' if k=='tr' else 'tr'}" title="{a(c['other_name'])}"><span aria-hidden="true">{k.upper()} / </span><span class="lang__o">{c['other_label']}</span><span class="sr-only">{a(c['other_name'])}</span></a>
-      <a class="btn btn--sm" href="#demo">{a(c['nav_cta'])}</a>
-    </div>
-  </div>
-</header>
-
-<main id="main">
-<section class="hero" aria-labelledby="hero-h">
+    home_main=f'''<section class="hero" aria-labelledby="hero-h">
   <div class="wrap g hero__in">
     <p class="rec" aria-hidden="true"><span class="rec__dot"></span> rec <span class="rec__tc" id="tc">00:00:00</span> <span class="rec__sep">/</span> {a(c['rec_place'])}</p>
     <img class="hero__logo" src="{b}assets/turco-logo.svg" alt="turco.studio" width="{HEROW[0]}" height="{HEROW[1]}">
@@ -278,7 +242,7 @@ def build(k):
       <audio id="audio" preload="metadata" loop></audio>
     </div>
     <p class="hero__sub">{a(c['hero_sub'])}</p>
-    <p class="hero__cta"><a class="btn" href="#demo">{a(c['cta1'])}</a> <a class="link" href="#{ids[0]}">{a(c['cta2'])} <span aria-hidden="true">↓</span></a></p>
+    <p class="hero__cta"><a class="btn" href="{pu['demo']}">{a(c['cta1'])}</a> <a class="link" href="#{ids[0]}">{a(c['cta2'])} <span aria-hidden="true">↓</span></a></p>
   </div>
 </section>
 
@@ -302,9 +266,10 @@ def build(k):
   </div>
 </section>
 
-<section class="sec book" id="{ids[2]}" aria-labelledby="book-h">
+'''
+    book_main=f'''<section class="sec book" id="{ids[2]}" aria-labelledby="book-h">
   <div class="wrap g book__grid">
-    <header class="sec__h reveal"><span class="idx">03</span><h2 id="book-h">{a(c['s_book'])}</h2></header>
+    <header class="sec__h reveal"><span class="idx">01</span><h2 id="book-h">{a(c['s_book'])}</h2></header>
     <div class="book__left">
       <p class="lead reveal">{a(c['book_intro'])}</p>
       <div class="req-note reveal" role="note"><span class="lbl">{a(c['notice_lbl'])}</span><p>{a(c['notice'])}</p></div>
@@ -377,9 +342,10 @@ def build(k):
   </div>
 </section>
 
-<section class="sec demo" id="demo" aria-labelledby="demo-h">
+'''
+    demo_main=f'''<section class="sec demo" id="demo" aria-labelledby="demo-h">
   <div class="wrap g demo__grid">
-    <header class="sec__h reveal"><span class="idx">04</span><h2 id="demo-h">{a(c['s_demo'])}</h2></header>
+    <header class="sec__h reveal"><span class="idx">01</span><h2 id="demo-h">{a(c['s_demo'])}</h2></header>
     <div class="demo__txt">
       <p class="lead reveal">{a(c['demo_intro'])}</p>
       <p class="note reveal">{t(c['reply_note'])}</p>
@@ -425,6 +391,61 @@ def build(k):
     </div>
   </div>
 </section>
+'''
+    def doc(page,main):
+      title={'home':c['title'],'book':f"{c['nav'][2][1]} — turco.studio",'demo':f"{c['nav'][3][1]} — turco.studio"}[page]
+      desc={'home':c['desc'],'book':c['book_intro'],'demo':c['demo_intro']}[page]
+      P='https://turco.studio'+pu[page]
+      trh='https://turco.studio'+PG['tr'][page]; enh='https://turco.studio'+PG['en'][page]
+      logo_href='#top' if page=='home' else pu['home']
+      lang_href=PG[OTH[k]][page]
+      b='/'
+      return f'''<!doctype html>
+<html lang="{c['lang']}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{a(title)}</title>
+<meta name="description" content="{a(desc)}">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="{P}">
+<link rel="alternate" hreflang="tr" href="{trh}">
+<link rel="alternate" hreflang="en" href="{enh}">
+<link rel="alternate" hreflang="x-default" href="{trh}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="turco.studio">
+<meta property="og:title" content="{a(title)}">
+<meta property="og:description" content="{a(desc)}">
+<meta property="og:url" content="{P}">
+<meta property="og:locale" content="{c['og_locale']}">
+<meta property="og:locale:alternate" content="{c['og_alt']}">
+<meta property="og:image" content="https://turco.studio/assets/turco-logo.svg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="{b}assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{b}assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{b}css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"MusicGroup","name":"turco.studio","url":"{P}","logo":"https://turco.studio/assets/turco-logo.svg","description":"{a(desc)}","email":"{EMAIL}","sameAs":["{IG_URL}"]}}</script>
+</head>
+<body>
+<a class="skip" href="#main">{a(c['skip'])}</a>
+<header class="nav" id="top">
+  <div class="nav__in">
+    <a class="nav__logo" href="{logo_href}" aria-label="{a(c['logo_alt'])}"><img src="{b}assets/turco-logo-nav.svg" alt="turco.studio" width="{NAVW[0]}" height="{NAVW[1]}"></a>
+    <nav class="nav__links" aria-label="{a(c['nav_label'])}"><ul>{nav_html(page)}</ul></nav>
+    <div class="nav__r">
+      <a class="lang" href="{lang_href}" hreflang="{'en' if k=='tr' else 'tr'}" lang="{'en' if k=='tr' else 'tr'}" title="{a(c['other_name'])}"><span aria-hidden="true">{k.upper()} / </span><span class="lang__o">{c['other_label']}</span><span class="sr-only">{a(c['other_name'])}</span></a>
+      <a class="btn btn--sm" href="{pu['demo']}">{a(c['nav_cta'])}</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+{main}
 </main>
 
 <footer class="foot">
@@ -435,7 +456,6 @@ def build(k):
         <p class="foot__tag">{a(c['foot_tag'])}</p>
       </div>
       <dl class="foot__info">
-        <div><dt class="lbl">{a(c['contact'])}</dt><dd>{mail_lnk}</dd></div>
         <div><dt class="lbl">{a(c['addr_label'])}</dt><dd>{a(c['addr'])}</dd></div>
         <div><dt class="lbl">{a(c['social'])}</dt><dd><ul class="soc">{soc}</ul></dd></div>
       </dl>
@@ -451,6 +471,9 @@ def build(k):
 </body>
 </html>
 '''
-open(OUT+'index.html','w').write(build('tr'))
-open(OUT+'en/index.html','w').write(build('en'))
+    return doc('home',home_main) if PAGE=='home' else doc('book',book_main) if PAGE=='book' else doc('demo',demo_main)
+def w(path,txt):
+    os.makedirs(os.path.dirname(OUT+path),exist_ok=True); open(OUT+path,'w').write(txt)
+for kk,paths in (('tr',{'home':'index.html','book':'randevu/index.html','demo':'demo/index.html'}),('en',{'home':'en/index.html','book':'en/booking/index.html','demo':'en/demo/index.html'})):
+    for pg,pth in paths.items(): w(pth,build(kk,pg))
 import _build_legal  # legal pages

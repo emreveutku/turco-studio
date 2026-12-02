@@ -3,7 +3,7 @@
 # [köşeli parantez] = sahibinin doldurması gereken yer tutucu
 import os, re, html
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'site') + '/'
-EMAIL = 'omersafatrzgl@gmail.com'
+EMAIL = 'info@turco.studio'
 UPDATED = {'tr': '2 Aralık 2026', 'en': '2 December 2026'}
 CONTROLLER = {'tr': '[Veri sorumlusunun adı soyadı / ticari unvanı]', 'en': '[Name / trade name of the data controller]'}
 ADDRESS = {'tr': '[açık adres], Küçükçekmece, İstanbul', 'en': '[full address], Küçükçekmece, Istanbul'}
